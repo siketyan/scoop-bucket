@@ -1,5 +1,5 @@
 {
-  "version": "0.4.5",
+  "version": "0.5.1",
   "description": "Yet another repository management with auto-attaching profiles",
   "homepage": "https://github.com/siketyan/ghr",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/siketyan/ghr/releases/download/v0.4.5/ghr-x86_64-pc-windows-msvc.tar.gz",
-      "hash": "180bbefae15b2824e54782e744c6296a6174ecce3ad1033cf588d03d3919e34c"
+      "url": "https://github.com/siketyan/ghr/releases/download/v0.5.1/ghr-x86_64-pc-windows-msvc.tar.gz",
+      "hash": "6e98972d8ac444a031acc90e05c865fe4fcb5df0d286c45e56a6a2a32a72a97b"
     }
   },
   "bin": "ghr.exe"
